@@ -34,7 +34,7 @@ public class Pro13 {
 
 		System.out.println(s2);
 
-		//System.out.println("reverse  Elemets =>" + s2.reversed());
+		//System.out.println("reverse  Elemets =>" + ((Object) s2).reversed());
 
 	}
 

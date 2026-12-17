@@ -1,8 +1,1 @@
-/**
- * 
- */
-/**
- * 
- */
-module Interview_practice {
-}
+

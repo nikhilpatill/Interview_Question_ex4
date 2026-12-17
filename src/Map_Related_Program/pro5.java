@@ -8,26 +8,32 @@ import java.util.Map;
 public class pro5 {
 
 	  // second largest elements
-    static void print2largest(Integer arr[], int arr_size)
+    static void print2largest(Integer arr[])
     {
         // Sort the array in descending order
         Arrays.sort(arr,Collections.reverseOrder());
-        // Start from second element as first
-        // element is the largest
-        for (int i = 1; i < arr_size; i++) {
-            // If the element is not
-            // equal to largest element
-            if (arr[i]!=arr[0]) {
-            	
-                System.out.printf("The first largest "
-                                      + "element is %d\n",
-                                  arr[i]);
-                return;
-            }
+        for(int i=0;i<arr.length-1;i++)
+        {
+        	 System.out.println("second largerst elements =>"+arr[1]);
+        	 break;
         }
-
-        System.out.printf("There is no second "
-                          + "largest element\n");
+       
+        
+        
+        
+    }
+    
+    public static void display(Integer[] arr) {
+    	
+    	Arrays.sort(arr,Collections.reverseOrder());
+    	
+    	for(int i=0;i<=arr.length-1;i++)
+    	{
+    		
+    		System.out.println(arr[i]);
+    		
+    		
+    	}
     }
 
     // Driver code
@@ -35,7 +41,8 @@ public class pro5 {
     {
         Integer arr[] = {12, 35, 1, 10, 34, 1 };
         int n = arr.length;
-        print2largest(arr, n);
+        display(arr);
+        print2largest(arr);
     }
 
 

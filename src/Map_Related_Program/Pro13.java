@@ -34,6 +34,7 @@ public class Pro13 {
 		    	if(s.getValue()>=1)
 		    	{
 		    		System.out.println(s.getKey() + " => " + s.getValue());
+		    		
 		    	}
 		    
 		    	

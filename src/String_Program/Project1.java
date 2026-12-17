@@ -8,29 +8,14 @@ public class Project1 {
 	
 	public static void main(String[] args) {
 
-		String name = "Great Responsibilities";
+		String name = "Gre13at Respon123sibilities";
 
-		char[] ch = name.toCharArray();
-
-		Map<Character, Integer> map = new HashMap<Character, Integer>();
-
-		for (char c : ch) {
-
-			if (map.containsKey(c)) {
-				map.put(c, map.get(c) + 1);
-			} else {
-				map.put(c, 1);
-			}
-
-		}
-
-		for (Map.Entry<Character, Integer> s : map.entrySet()) {
-			if (s.getKey() >=1) {
-				System.out.println(s.getKey() + s.getValue());
-
-			}
-		}
-
+		String name1 = name.replaceAll("[^0-9]", "") ;
+		
+		System.out.println(name1);
+		
+		
+		
 	}
 
 }

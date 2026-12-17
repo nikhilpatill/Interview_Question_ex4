@@ -14,6 +14,8 @@ public class Program12 {
 		Map<Character, Integer> map = new HashMap<Character, Integer>();
 
 		for (char c : ch) {
+			
+			
 
 			if (map.containsKey(c)) {
 				map.put(c, map.get(c) + 1);
